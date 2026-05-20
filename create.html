@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StayrHub | Create Ad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="create">
+    <!-- الحاوية الرئيسية للتطبيق مع الخلفيات والمؤثرات المشتركة بين الصفحات -->
+    <div class="app-shell">
+      <div class="backdrop">
+        <div class="aurora aurora-one"></div>
+        <div class="aurora aurora-two"></div>
+        <div class="aurora aurora-three"></div>
+        <img class="brand-watermark" src="ozVVL.jpg" alt="" />
+      </div>
+      <div class="particle-field" id="particleField" aria-hidden="true"></div>
+
+      <header class="nav">
+        <a class="brand" href="index.html" aria-label="StayrHub home">
+          <img class="brand-mark" src="logomin.jpg" alt="" />
+          <span>StayrHub</span>
+        </a>
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" id="themeToggle" aria-label="Toggle color mode">
+            <span class="toggle-track"><span class="toggle-thumb"></span></span>
+            <span id="themeLabel">Dark</span>
+          </button>
+          <details class="site-menu">
+            <summary aria-label="Open navigation menu"><span></span><span></span><span></span></summary>
+            <nav class="menu-panel" aria-label="Site navigation">
+              <a href="index.html" data-page-link="home">Home</a>
+              <a href="ad.html?id=ad-1" data-page-link="ad">Featured Ad</a>
+              <div class="menu-group">
+                <span>Account</span>
+                <a href="login.html" data-page-link="login">Login</a>
+                <a href="delegate.html" data-page-link="delegate">Delegates</a>
+                <a href="admin.html" data-page-link="admin">Admin</a>
+                <a href="create.html" data-page-link="create">Create Ad</a>
+                <a href="register.html" data-page-link="register">Create Account</a>
+              </div>
+            </nav>
+          </details>
+        </div>
+      </header>
+
+      <main class="page-shell">
+        <!-- صفحة إنشاء إعلان جديد -->
+        <section class="form-page page-enter">
+          <div class="section-heading">
+            <p class="eyebrow">New advertisement</p>
+            <h1>Create your ad</h1>
+          </div>
+
+          <form class="create-form glass" id="createAdForm" novalidate>
+            <div class="form-grid">
+              <label class="field">
+                <span>Account name</span>
+                <input name="owner" type="text" placeholder="Example: Nora Services" required />
+                <small class="message"></small>
+              </label>
+
+              <label class="field">
+                <span>Chosen delegate</span>
+                <input name="delegate" type="text" placeholder="Example: Amine" required />
+                <small class="message"></small>
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Ad title</span>
+              <input name="title" type="text" placeholder="Example: I need help cleaning my home" required />
+              <small class="message"></small>
+            </label>
+
+            <div class="form-grid">
+              <label class="field">
+                <span>Service type</span>
+                <select name="type" required>
+                  <option value="">Choose a service type</option>
+                  <option value="home-cleaning">Home cleaning</option>
+                  <option value="child-care">Child care</option>
+                  <option value="elder-care">Elder care</option>
+                  <option value="errands">Errands</option>
+                  <option value="cooking">Cooking</option>
+                </select>
+                <small class="message"></small>
+              </label>
+
+              <label class="field">
+                <span>City</span>
+                <select name="city" required>
+                  <option value="">Choose a city</option>
+                  <option value="casablanca">Casablanca</option>
+                  <option value="marrakech">Marrakech</option>
+                  <option value="rabat">Rabat</option>
+                  <option value="tanger">Tangier</option>
+                </select>
+                <small class="message"></small>
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Short description</span>
+              <textarea name="description" rows="5" placeholder="Write the ad details clearly and briefly" required></textarea>
+              <small class="message"></small>
+            </label>
+
+            <label class="field">
+              <span>Phone number</span>
+              <input name="phone" type="tel" placeholder="+212 600 000 000" required />
+              <small class="message"></small>
+            </label>
+
+            <label class="field">
+              <span>Image URLs</span>
+              <textarea name="images" rows="4" placeholder="Add one image URL per line. The first image appears on the card."></textarea>
+              <small class="message"></small>
+            </label>
+
+            <button class="primary-btn" type="submit">
+              <span>Publish Ad</span>
+              <span class="btn-loader"></span>
+            </button>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

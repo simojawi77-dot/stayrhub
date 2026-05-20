@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StayrHub | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <!-- الحاوية الرئيسية للتطبيق مع الخلفيات والمؤثرات المشتركة بين الصفحات -->
+    <div class="app-shell">
+      <div class="backdrop">
+        <div class="aurora aurora-one"></div>
+        <div class="aurora aurora-two"></div>
+        <div class="aurora aurora-three"></div>
+        <img class="brand-watermark" src="ozVVL.jpg" alt="" />
+      </div>
+
+      <!-- حقل الجزيئات المتحركة في أسفل الصفحة ويتفاعل مع حركة الماوس -->
+      <div class="particle-field" id="particleField" aria-hidden="true"></div>
+
+      <!-- شريط التنقل الثابت مع الشعار وقائمة الصفحات -->
+      <header class="nav">
+        <a class="brand" href="index.html" aria-label="StayrHub home">
+          <img class="brand-mark" src="logomin.jpg" alt="" />
+          <span>StayrHub</span>
+        </a>
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" id="themeToggle" aria-label="Toggle color mode">
+            <span class="toggle-track">
+              <span class="toggle-thumb"></span>
+            </span>
+            <span id="themeLabel">Dark</span>
+          </button>
+          <details class="site-menu">
+            <summary aria-label="Open navigation menu">
+              <span></span>
+              <span></span>
+              <span></span>
+            </summary>
+            <nav class="menu-panel" aria-label="Site navigation">
+              <a href="index.html" data-page-link="home">Home</a>
+              <a href="ad.html?id=ad-1" data-page-link="ad">Featured Ad</a>
+              <div class="menu-group">
+                <span>Account</span>
+                <a href="login.html" data-page-link="login">Login</a>
+                <a href="delegate.html" data-page-link="delegate">Delegates</a>
+                <a href="admin.html" data-page-link="admin">Admin</a>
+                <a href="create.html" data-page-link="create">Create Ad</a>
+                <a href="register.html" data-page-link="register">Create Account</a>
+              </div>
+            </nav>
+          </details>
+        </div>
+      </header>
+
+      <main class="page-shell">
+        <!-- الصفحة الرئيسية مع البحث وبطاقات الإعلانات -->
+        <section class="home-page page-enter">
+          <div class="home-hero">
+            <div>
+            <p class="eyebrow">Trusted service bookings</p>
+            <h1>Book the right person for the right service.</h1>
+            </div>
+            <a class="primary-btn compact" href="create.html">Create Ad</a>
+          </div>
+
+          <section class="search-panel glass" aria-label="Search advertisements">
+            <label class="search-input">
+              <span class="icon">⌕</span>
+              <input id="searchInput" type="search" placeholder="Search by account name" />
+            </label>
+            <div class="filter-row">
+              <label>
+                <span>City</span>
+                <select id="citySelect">
+                  <option value="all">All cities</option>
+                  <option value="casablanca">Casablanca</option>
+                  <option value="marrakech">Marrakech</option>
+                  <option value="rabat">Rabat</option>
+                  <option value="tanger">Tangier</option>
+                </select>
+              </label>
+              <label>
+                <span>Service type</span>
+                <select id="typeSelect">
+                  <option value="all">All services</option>
+                  <option value="home-cleaning">Home cleaning</option>
+                  <option value="child-care">Child care</option>
+                  <option value="elder-care">Elder care</option>
+                  <option value="errands">Errands</option>
+                  <option value="cooking">Cooking</option>
+                </select>
+              </label>
+            </div>
+          </section>
+
+          <section class="ads-grid" id="adsGrid" aria-label="Advertisements"></section>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
